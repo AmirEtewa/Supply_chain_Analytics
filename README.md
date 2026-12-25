@@ -79,10 +79,7 @@ The Gold layer is used in Power BI, where measures and calculated columns suppor
 **Approach:** I combined sales quantities with product information and used quantity multiplied by unit price as a revenue proxy. I explored sales by month, category, SKU, and location.
 
 **Dashboard visuals:**
-- Total sales and total quantity sold KPI cards.
-- Monthly sales by category, with a detailed matrix.
-- SKU x location matrix of revenue and units sold.
-- Revenue by location.
+![Sales_Analytics](Images\Sales_Analytics.png)
 
 **Insights:**
 - The 2026 report totals approximately **529.08K** in sales proxy and **35K** units sold (35,076).
@@ -97,9 +94,8 @@ The Gold layer is used in Power BI, where measures and calculated columns suppor
 **Approach:** I compared sales against on-hand inventory and low-stock exposure across categories, locations, and SKUs.
 
 **Dashboard visuals:**
-- Weekly sales versus week-end on-hand inventory by product.
-- On-hand range distribution.
-- Category and SKU low-stock matrices alongside on-hand quantities.
+
+![Highlight](Images\Executive Overview_Highlight.png)
 
 **Insights:**
 - The clearest imbalance is by **location**: DC-001 holds roughly 300 units per SKU with almost no low-stock weeks, while stores hold under 25. Surplus sits in the distribution center, not in stores.
