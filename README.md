@@ -4,7 +4,7 @@
 
 Hello! Welcome to my Supply Chain Analysis project repository. Here, I'll walk you through how sales, stock and inventory tell different parts of the supply chain story, as this project brings them together to explore product availability, sales performance, inventory levels, and replenishment behavior.
 
-First I would like to thank [Ali Ahmad](https://url.com](https://www.youtube.com/@aliahmaddata/videos) for publishing the data and guidance on this project, click the name for channel link.
+First I would like to thank [Ali Ahmad](https://www.youtube.com/@aliahmaddata/videos) for publishing the data and guidance on this project, click the name for channel link.
 
 The goal is not just to report sales, but to see how demand relates to stock levels and inventory movements, and to spot potential stock risks and imbalances.
 
