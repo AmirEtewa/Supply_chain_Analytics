@@ -66,7 +66,7 @@ The project connects several types of records:
 
 **Dashboard visuals:**
 
-![Inventory_Analysis](Images_\Inventory_Analysis.png)
+![Inventory_Analysis](Images_/Inventory_Analysis.png)
 
 **Insights:**
 - **When:** the overall low-stock percentage is 53% in January, then settles around 36-41% from February to November. It rises to 44% in December, alongside the late-year sales increase therefore the low stock percentage increases.
@@ -81,7 +81,7 @@ The project connects several types of records:
 **Approach:** I combined sales quantities with product information and used quantity multiplied by unit price as a revenue proxy. I explored sales by month, category, SKU, and location.
 
 **Dashboard visuals:**
-![Sales_Analytics](Images_\Sales_Analytics.png)
+![Sales_Analytics](Images_/Sales_Analytics.png)
 
 **Insights:**
 - The 2026 report totals approximately **529.08K** in sales proxy and **35K** units sold (35,076).
@@ -97,7 +97,7 @@ The project connects several types of records:
 
 **Dashboard visuals:**
 
-![Executive Overview_Highlight](Images_\Executive_Overview_Highlight.png)
+![Executive Overview_Highlight](Images_/Executive_Overview_Highlight.png)
 
 **Insights:**
 - The clearest imbalance is by **location**: DC-001 holds roughly 300 units per SKU with almost no low-stock weeks, while stores hold under 25. Surplus sits in the distribution center, not in stores.
@@ -109,7 +109,7 @@ The project connects several types of records:
 **Approach:** I used inventory movement records, filtered to `REPLENISH`, and counted replenishment events by SKU and destination location (`ToLocationID`). I also looked at net movement and movement volumes by type.
 
 **Dashboard visuals:**
-![Movement_Analysis](Images_\Movement_Analysis.png)
+![Movement_Analysis](Images_/Movement_Analysis.png)
 
 **Insights:**
 - Replenishment frequency is uneven across SKUs. SKU-0025 (83 events), SKU-0021 (82), and SKU-0019 (79) are replenished most often, around 20-26 times per store. Other SKUs receive only about 22-27 events in total.
@@ -122,7 +122,7 @@ The project connects several types of records:
 **Approach:** Summed the net moved quantity across the year for all movement cases, represented on a graph where the negative values reflects a sale and the positive value reflects a replenishment whether the direction of stock changes makes sense in relation to sales and replenishment activity.
 
 **Dashboard visuals:**
-![Movement_Analysis_Highlight](Images_\Movement_Analysis_Highlight.png)
+![Movement_Analysis_Highlight](Images_/Movement_Analysis_Highlight.png)
 
 **Insights:**
 - **Sales and movements agree.** Total quantity sold (35K) matches the quantity of `SALE` movements (35K).
