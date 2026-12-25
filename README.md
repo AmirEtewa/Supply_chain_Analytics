@@ -95,7 +95,7 @@ The Gold layer is used in Power BI, where measures and calculated columns suppor
 
 **Dashboard visuals:**
 
-![Highlight](Images\Executive Overview_Highlight.png)
+![Executive Overview_Highlight](Images\Executive Overview_Highlight.png)
 
 **Insights:**
 - The clearest imbalance is by **location**: DC-001 holds roughly 300 units per SKU with almost no low-stock weeks, while stores hold under 25. Surplus sits in the distribution center, not in stores.
