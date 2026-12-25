@@ -66,7 +66,7 @@ The project connects several types of records:
 
 **Dashboard visuals:**
 
-![Inventory_Analysis](Images/Inventory_Analysis.png)
+![Inventory_Analysis](Images\Inventory_Analysis.png)
 
 **Insights:**
 - **When:** the overall low-stock percentage is 53% in January, then settles around 36-41% from February to November. It rises to 44% in December, alongside the late-year sales increase therefore the low stock percentage increases.
